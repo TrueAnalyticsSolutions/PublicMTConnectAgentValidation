@@ -1,0 +1,252 @@
+{
+  "generated_at": "2026-12-21T08:13:22+00:00",
+  "total": 11,
+  "compliant": 0,
+  "non_compliant": 10,
+  "unreachable": 1,
+  "error": 0,
+  "agents": [
+    {
+      "name": "MTConnect Institute Demo",
+      "vendor": "MTConnect Institute",
+      "host": "https://demo.mtconnect.org/",
+      "probe_url": "https://demo.mtconnect.org/probe",
+      "slug": "mtconnect-institute-demo",
+      "status": "non-compliant",
+      "details": "Validator API/upload failure",
+      "report_id": null,
+      "validator_results": [
+        {
+          "filePath": "probe.xml",
+          "status": 405,
+          "ok": false,
+          "body": "Method Not Allowed\n",
+          "compliant": false,
+          "validationErrorCount": 0,
+          "validationWarningCount": 0,
+          "validationMessage": "Validation API returned HTTP 405"
+        }
+      ]
+    },
+    {
+      "name": "Mazak M12345",
+      "vendor": "Mazak",
+      "host": "http://mtconnect.mazakcorp.com:5701/",
+      "probe_url": "http://mtconnect.mazakcorp.com:5701/probe",
+      "slug": "mazak-m12345",
+      "status": "non-compliant",
+      "details": "Validator API/upload failure",
+      "report_id": null,
+      "validator_results": [
+        {
+          "filePath": "probe.xml",
+          "status": 405,
+          "ok": false,
+          "body": "Method Not Allowed\n",
+          "compliant": false,
+          "validationErrorCount": 0,
+          "validationWarningCount": 0,
+          "validationMessage": "Validation API returned HTTP 405"
+        }
+      ]
+    },
+    {
+      "name": "Mazak M12346 3 axis mill",
+      "vendor": "Mazak",
+      "host": "http://mtconnect.mazakcorp.com:5717/",
+      "probe_url": "http://mtconnect.mazakcorp.com:5717/probe",
+      "slug": "mazak-m12346-3-axis-mill",
+      "status": "non-compliant",
+      "details": "Validator API/upload failure",
+      "report_id": null,
+      "validator_results": [
+        {
+          "filePath": "probe.xml",
+          "status": 405,
+          "ok": false,
+          "body": "Method Not Allowed\n",
+          "compliant": false,
+          "validationErrorCount": 0,
+          "validationWarningCount": 0,
+          "validationMessage": "Validation API returned HTTP 405"
+        }
+      ]
+    },
+    {
+      "name": "Mazak MFMS10-MC1",
+      "vendor": "Mazak",
+      "host": "http://mtconnect.mazakcorp.com:5609/",
+      "probe_url": "http://mtconnect.mazakcorp.com:5609/probe",
+      "slug": "mazak-mfms10-mc1",
+      "status": "non-compliant",
+      "details": "Validator API/upload failure",
+      "report_id": null,
+      "validator_results": [
+        {
+          "filePath": "probe.xml",
+          "status": 405,
+          "ok": false,
+          "body": "Method Not Allowed\n",
+          "compliant": false,
+          "validationErrorCount": 0,
+          "validationWarningCount": 0,
+          "validationMessage": "Validation API returned HTTP 405"
+        }
+      ]
+    },
+    {
+      "name": "Mazak MFMS10-MC2",
+      "vendor": "Mazak",
+      "host": "http://mtconnect.mazakcorp.com:5610/",
+      "probe_url": "http://mtconnect.mazakcorp.com:5610/probe",
+      "slug": "mazak-mfms10-mc2",
+      "status": "non-compliant",
+      "details": "Validator API/upload failure",
+      "report_id": null,
+      "validator_results": [
+        {
+          "filePath": "probe.xml",
+          "status": 405,
+          "ok": false,
+          "body": "Method Not Allowed\n",
+          "compliant": false,
+          "validationErrorCount": 0,
+          "validationWarningCount": 0,
+          "validationMessage": "Validation API returned HTTP 405"
+        }
+      ]
+    },
+    {
+      "name": "Mazak MFMS18-MC1 HCN Q",
+      "vendor": "Mazak",
+      "host": "http://mtconnect.mazakcorp.com:5612/",
+      "probe_url": "http://mtconnect.mazakcorp.com:5612/probe",
+      "slug": "mazak-mfms18-mc1-hcn-q",
+      "status": "non-compliant",
+      "details": "Validator API/upload failure",
+      "report_id": null,
+      "validator_results": [
+        {
+          "filePath": "probe.xml",
+          "status": 405,
+          "ok": false,
+          "body": "Method Not Allowed\n",
+          "compliant": false,
+          "validationErrorCount": 0,
+          "validationWarningCount": 0,
+          "validationMessage": "Validation API returned HTTP 405"
+        }
+      ]
+    },
+    {
+      "name": "Mazak Mill w/SMooth-G",
+      "vendor": "Mazak",
+      "host": "http://mtconnect.mazakcorp.com:5611/",
+      "probe_url": "http://mtconnect.mazakcorp.com:5611/probe",
+      "slug": "mazak-mill-w-smooth-g",
+      "status": "non-compliant",
+      "details": "Validator API/upload failure",
+      "report_id": null,
+      "validator_results": [
+        {
+          "filePath": "probe.xml",
+          "status": 405,
+          "ok": false,
+          "body": "Method Not Allowed\n",
+          "compliant": false,
+          "validationErrorCount": 0,
+          "validationWarningCount": 0,
+          "validationMessage": "Validation API returned HTTP 405"
+        }
+      ]
+    },
+    {
+      "name": "Stratasys F3300",
+      "vendor": "Stratasys",
+      "host": "https://f3300.mtconnect.stratasys.com/",
+      "probe_url": "https://f3300.mtconnect.stratasys.com/probe",
+      "slug": "stratasys-f3300",
+      "status": "non-compliant",
+      "details": "Validator API/upload failure",
+      "report_id": null,
+      "validator_results": [
+        {
+          "filePath": "probe.xml",
+          "status": 405,
+          "ok": false,
+          "body": "Method Not Allowed\n",
+          "compliant": false,
+          "validationErrorCount": 0,
+          "validationWarningCount": 0,
+          "validationMessage": "Validation API returned HTTP 405"
+        }
+      ]
+    },
+    {
+      "name": "Stratasys F370CR",
+      "vendor": "Stratasys",
+      "host": "https://f370cr.mtconnect.stratasys.com/",
+      "probe_url": "https://f370cr.mtconnect.stratasys.com/probe",
+      "slug": "stratasys-f370cr",
+      "status": "unreachable",
+      "details": "Could not fetch /probe from remote host",
+      "report_id": null,
+      "validator_results": [
+        {
+          "filePath": "probe.xml",
+          "status": 405,
+          "ok": false,
+          "body": "Method Not Allowed\n",
+          "compliant": false,
+          "validationErrorCount": 0,
+          "validationWarningCount": 0,
+          "validationMessage": "Validation API returned HTTP 405"
+        }
+      ]
+    },
+    {
+      "name": "Stratasys F450mc",
+      "vendor": "Stratasys",
+      "host": "https://fortus450mc.mtconnect.stratasys.com/",
+      "probe_url": "https://fortus450mc.mtconnect.stratasys.com/probe",
+      "slug": "stratasys-f450mc",
+      "status": "non-compliant",
+      "details": "Validator API/upload failure",
+      "report_id": null,
+      "validator_results": [
+        {
+          "filePath": "probe.xml",
+          "status": 405,
+          "ok": false,
+          "body": "Method Not Allowed\n",
+          "compliant": false,
+          "validationErrorCount": 0,
+          "validationWarningCount": 0,
+          "validationMessage": "Validation API returned HTTP 405"
+        }
+      ]
+    },
+    {
+      "name": "Stratasys F900",
+      "vendor": "Stratasys",
+      "host": "https://mtconnect.stratasys.com/",
+      "probe_url": "https://mtconnect.stratasys.com/probe",
+      "slug": "stratasys-f900",
+      "status": "non-compliant",
+      "details": "Validator API/upload failure",
+      "report_id": null,
+      "validator_results": [
+        {
+          "filePath": "probe.xml",
+          "status": 405,
+          "ok": false,
+          "body": "Method Not Allowed\n",
+          "compliant": false,
+          "validationErrorCount": 0,
+          "validationWarningCount": 0,
+          "validationMessage": "Validation API returned HTTP 405"
+        }
+      ]
+    }
+  ]
+}
